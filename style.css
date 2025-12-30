@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f9ff;
+  color: #0a1a33;
+  text-align: center;
+}
+
+/* Language Toggle */
+.lang-toggle {
+  background: #e3f2fd;
+  padding: 10px;
+}
+
+.lang-toggle button {
+  margin: 0 5px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #0d47a1, #1976d2);
+  color: white;
+}
+
+.call-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 28px;
+  background: white;
+  color: #0d47a1;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* NAV */
+nav {
+  background: white;
+  padding: 10px;
+}
+
+nav button {
+  margin: 5px;
+  padding: 10px 15px;
+  background: #1976d2;
+  color: white;
+  border: none;
+}
+
+/* SECTIONS */
+section {
+  padding: 40px 20px;
+}
+
+h2 {
+  color: #0d47a1;
+}
+
+.service {
+  background: white;
+  max-width: 450px;
+  margin: 15px auto;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* FOOTER */
+footer {
+  background: #0d47a1;
+  color: white;
+  padding: 15px;
+}

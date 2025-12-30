@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soldadura Express</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LANGUAGE TOGGLE -->
+<div class="lang-toggle">
+  <button onclick="setLanguage('Español')">Español</button>
+  <button onclick="setLanguage('English')">English</button>
+</div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1 id="title"></h1>
+    <p id="subtitle"></p>
+
+    <a href="tel:15551234567" class="call-button" id="callButton"></a>
+  </header>
+
+  <!-- NAV -->
+  <nav>
+    <button onclick="scrollToSection('about')" id="navAbout"></button>
+    <button onclick="scrollToSection('services')" id="navServices"></button>
+    <button onclick="scrollToSection('location')" id="navLocation"></button>
+    <button onclick="scrollToSection('contact')" id="navContact"></button>
+  </nav>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2 id="aboutTitle"></h2>
+    <p id="aboutText"></p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2 id="servicesTitle"></h2>
+
+    <div class="service" id="service1"></div>
+    <div class="service" id="service2"></div>
+    <div class="service" id="service3"></div>
+  </section>
+
+  <!-- LOCATION -->
+  <section id="location">
+    <h2 id="locationTitle"></h2>
+    <p id="locationText"></p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2 id="contactTitle"></h2>
+
+    <p>
+      📞 <a href="tel:15551234567">+1 (555) 123-4567</a>
+    </p>
+
+    <p>
+      ✉️ <a href="mailto:ironforgewelding@email.com">
+        ironforgewelding@email.com
+      </a>
+    </p>
+  </section>
+
+  <footer>
+    <p id="footerText"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
